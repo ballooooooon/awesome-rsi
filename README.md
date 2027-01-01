@@ -107,6 +107,7 @@ The object of evolution is the agent's experience, skills, and context rather th
 - [Recursive Introspection: Teaching Language Model Agents How to Self-Improve](https://arxiv.org/abs/2407.18219) - Trains models to inspect failed prior attempts and recursively improve on subsequent turns. (NeurIPS 2024)
 - [A-MEM: Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110) - Dynamically linked note networks whose organization evolves as experience accumulates. (NeurIPS 2025)
 - [Agentic Context Engineering (ACE)](https://arxiv.org/abs/2510.04618) - Treats context as a structured playbook that evolves via incremental updates, avoiding context collapse. (ICLR 2026)
+- [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) - Distills user-agent trajectories into lessons and stores each at user-agent pair, user, agent, or global scope, depending on whom it helps and what it may disclose. (arXiv 2026)
 
 ## L4 Harness & Self-Modification Layer
 
