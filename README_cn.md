@@ -107,6 +107,7 @@
 - [Recursive Introspection: Teaching Language Model Agents How to Self-Improve](https://arxiv.org/abs/2407.18219) - 训练模型检查先前失败的尝试，并在后续轮次递归改进。(NeurIPS 2024)
 - [A-MEM: Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110) - 动态链接的笔记网络，组织方式随经验积累而演化。(NeurIPS 2025)
 - [Agentic Context Engineering (ACE)](https://arxiv.org/abs/2510.04618) - 将上下文视为结构化 playbook（行动手册），通过增量更新使其进化，避免上下文坍塌。(ICLR 2026)
+- [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) - 将用户与 Agent 的交互轨迹提炼为经验，并按受益对象与可披露范围存入“用户-Agent 对、用户、Agent、全局”四类作用域。(arXiv 2026)
 
 ## L4 脚手架与自修改层
 
